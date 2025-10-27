@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styleLog.css">
+</head>
+<body>
+    <div class="container">
+        <h2>MaoChat 🐾</h2>
+        <input id="usernameInput" placeholder="พิมพ์ชื่อของคุณ...">
+        <button onclick="joinChat()">เข้าสู่ห้องแชท</button>
+    </div>
+
+    <script>
+        function joinChat(){
+            const name = document.getElementById("usernameInput").value.trim();
+            if(name !== ""){
+                localStorage.setItem("username", name)
+                window.location.href = "index.html";
+            }else{
+                alert("กรุณากรอกชื่อก่อนเข้าแชท");
+            }
+        }
+    </script>
+</body>
+</html>

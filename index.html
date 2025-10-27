@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MaoChat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="chat-layout">
+      <aside class="sidebar">
+        <h3>🐱 MaoChat</h3>
+        <p id="displayName" class="username"></p>
+        <button id="globalBtn" onclick="joinGlobal()">🌍 แชทโลก</button>
+        <div id="privateRooms"></div>
+        <button onclick="createPrivateRoom()">➕ แชทส่วนตัว</button>
+        <button onclick="logout()">🚪 ออกจากระบบ</button>
+      </aside>
+
+      <main class="chat-window">
+        <div id="chatArea" class="chat-area"></div>
+
+        <form class="chat-input" onsubmit="sendMessage(event)">
+          <input id="messageInput" placeholder="พิมพ์ข้อความ..." />
+          <button type="submit">ส่ง</button>
+        </form>
+      </main>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="./js/chat.js"></script>
+  </body>
+</html>

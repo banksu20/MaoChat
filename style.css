@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: "Noto Sans Thai", sans-serif;
+  background: linear-gradient(135deg, #6fa9ff, #a77bff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.login-container input {
+  padding: 10px;
+  width: 80%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.login-container button {
+  background: #6fa9ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.chat-layout {
+  display: flex;
+  background: white;
+  width: 800px;
+  height: 600px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.sidebar {
+  background: #2e2e4e;
+  color: white;
+  width: 220px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar button {
+  background: #ffffff33;
+  border: none;
+  color: white;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sidebar button.active{
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.sidebar button:hover {
+  background: #ffffff55;
+}
+
+.chat-window {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #f5f6fa;
+}
+
+.chat-area {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.msg {
+  background: #ddd;
+  border-radius: 12px;
+  padding: 8px 12px;
+  margin: 5px 0;
+  max-width: 60%;
+}
+
+.msg.self {
+  background: #6fa9ff;
+  color: white;
+  align-self: flex-end;
+}
+
+.chat-input {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+}
+
+.chat-input input {
+  flex: 1;
+  border: none;
+  border-radius: 12px;
+  padding: 10px;
+  outline: none;
+}
+
+.chat-input button {
+  background: #6fa9ff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+
+.username {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  margin: 0.5rem 0 1rem;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1rem;
+}
